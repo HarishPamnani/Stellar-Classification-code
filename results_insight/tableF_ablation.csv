@@ -1,0 +1,13 @@
+Model,Feature set,n features,accuracy,macro-F1
+Random Forest,"Raw u,g,r,i,z + redshift (baseline)",6,0.978549785,0.974916502
+Random Forest,Final 9 features,9,0.979819798,0.9764163
+Random Forest,Final without redshift,8,0.888498885,0.855709176
+Random Forest,"Raw u,g,r,i,z (no redshift)",5,0.876668767,0.841532919
+Random Forest,Colours only (no redshift),5,0.866598666,0.829978542
+Random Forest,Colours + redshift,6,0.977729777,0.974025205
+Logistic Regression,"Raw u,g,r,i,z + redshift (baseline)",6,0.930489305,0.922229721
+Logistic Regression,Final 9 features,9,0.931359314,0.923141287
+Logistic Regression,Final without redshift,8,0.758397584,0.670580882
+Logistic Regression,"Raw u,g,r,i,z (no redshift)",5,0.759567596,0.670014785
+Logistic Regression,Colours only (no redshift),5,0.737477375,0.598677757
+Logistic Regression,Colours + redshift,6,0.920159202,0.912817089
